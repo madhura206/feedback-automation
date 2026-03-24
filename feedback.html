@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            width: 450px;
+            margin: auto;
+            margin-top: 40px;
+            background: rgba(255,255,255,0.9);
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Feedback Form</h2>
+
+    <form id="feedbackForm" onsubmit="return validateForm()">
+
+<label>Name:</label><br>
+<input type="text" id="name" placeholder="Enter your name"><br><br>
+
+<label>Email:</label><br>
+<input type="text" id="email" placeholder="Enter your email"><br><br>
+
+<label>Mobile:</label><br>
+<input type="text" id="mobile" placeholder="Enter mobile number"><br><br>
+
+<label>Department:</label><br>
+<select id="department">
+    <option value="">Select Department</option>
+    <option>CSE</option>
+    <option>IT</option>
+    <option>ENTC</option>
+    <option>Mechanical</option>
+</select><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+<br><br>
+
+<label>Feedback:</label><br>
+<textarea id="feedback" placeholder="Enter feedback"></textarea><br><br>
+
+<button type="submit" id="submitBtn">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
